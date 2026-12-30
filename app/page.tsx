@@ -1,3 +1,4 @@
+import Script from "next/script";
 import { CreateStoreForm } from "@/components/CreateStoreForm";
 import { Receipt } from "@/components/Receipt";
 
@@ -90,6 +91,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <div className="mx-auto my-8 max-w-xl px-4" data-email-signup-inline="" data-source="shelf-footer" data-title="Get updates from Suede" />
+      <Script src="/email-signup.js" strategy="afterInteractive" data-name="Suede" data-auto="off" data-privacy="https://suedeai.org/privacy/" />
     </main>
   );
 }
